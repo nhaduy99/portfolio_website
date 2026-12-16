@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kelp in Motion | Seaweed 3D Case Study | Dr Hubert Nguyen</title>
+<meta name="description" content="Compare real kelp footage with a single-view 3D visualisation and explore how to validate non-destructive seaweed biomass estimates.">
+<link rel="stylesheet" href="../tidal.css">
+</head>
+<body class="kelp-page">
+<a class="kelp-skip" href="#main">Skip to content</a>
+<header class="kelp-nav"><div class="kelp-wrap">
+<a class="kelp-brand" href="../"><span>HN</span> Hubert Nguyen, PhD</a>
+<nav aria-label="Case study navigation"><a href="../#work">Portfolio</a><a href="#validation">Validation plan</a></nav>
+</div></header>
+<main id="main">
+<div class="kelp-dark">
+  <div class="kelp-wrap kelp-hero">
+    <p class="tidal-kicker"><span></span> COMPUTER VISION / MARINE IMAGING</p>
+    <h1>Kelp in motion<span>.</span></h1>
+    <p class="kelp-deck">Comparing real underwater footage with a 3D visualisation of a moving kelp canopy.</p>
+    <div class="kelp-hero-links"><a class="tidal-button" href="#comparison">Watch the comparison <span aria-hidden="true">↓</span></a><a href="#biomass">See the biomass example ↓</a></div>
+  </div>
+  <section class="kelp-wrap kelp-screen" id="comparison" aria-labelledby="compare-title">
+    <header><div><p class="tidal-kicker">01 / MOTION STUDY</p><h2 id="compare-title">Footage and 3D, side by side</h2></div><span class="kelp-chip">18 SECOND DEMO</span></header>
+    <figure>
+      <video controls playsinline preload="metadata" poster="comparison.webp" width="1120" height="866" aria-label="Real kelp footage and animated 3D reconstruction side by side">
+        <source src="comparison.mp4" type="video/mp4">
+        <a href="comparison.mp4">Download the comparison video</a>
+      </video>
+      <figcaption><strong>Left:</strong> kelp filmed at the Monterey Bay Aquarium. <strong>Right:</strong> an approximate 3D visualisation animated using selected motion landmarks. Depth, bending and hidden surfaces are not verified by the footage.</figcaption>
+    </figure>
+    <p class="kelp-source">Footage: <a href="https://commons.wikimedia.org/wiki/File:Kelpforest_vert.webm">Kelpforest vert, by Eric Polk</a> via Wikimedia Commons. Cropped and adapted under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+  </section>
+</div>
+<section class="kelp-wrap kelp-section" id="biomass" aria-labelledby="mass-title">
+  <div class="kelp-measure">
+    <div>
+      <p class="tidal-kicker">02 / MEASUREMENT EXAMPLE</p>
+      <h2 id="mass-title">When kelp sways, what changes?</h2>
+      <p>Blades turn and overlap as they move, changing how much kelp the camera can see. The video plots that visible coverage as a share of the image. It does not measure the total area of the blades.</p>
+      <aside class="kelp-note"><strong>Illustrative inputs and outputs</strong><p>The area, thickness, volume and mass in this example are assumed or calculated from assumed values. No biomass was measured from the footage.</p></aside>
+      <dl class="kelp-metrics"><div><dt>Assumed blade area</dt><dd>500 cm²</dd></div><div><dt>Example tissue volume</dt><dd>25 cm³</dd></div><div><dt>Example fresh mass</dt><dd>26.25 g</dd></div></dl>
+    </div>
+    <figure class="kelp-mass-video">
+      <video controls playsinline preload="none" poster="biomass.webp" width="1000" height="1146" aria-label="Visible kelp coverage and illustrative biomass calculation">
+        <source src="biomass.mp4" type="video/mp4">
+        <a href="biomass.mp4">Download the illustrative biomass video</a>
+      </video>
+      <figcaption>Same aquarium sequence, with a coverage plot and worked example. Footage credit and licence above.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="kelp-wrap kelp-section kelp-rules" id="validation" aria-labelledby="validate-title">
+  <p class="tidal-kicker">03 / PROPOSED VALIDATION</p>
+  <h2 id="validate-title">How to check the estimates</h2>
+  <div class="kelp-step-grid">
+    <article><span>01</span><h3>Calibrate the cameras</h3><p>Use synchronised views and an underwater scale reference to recover physical dimensions. Test under different flow and lighting conditions.</p></article>
+    <article><span>02</span><h3>Measure the same specimens</h3><p>Compare reconstructed blade area against scaled images, and record standardised fresh and dry masses for the same samples.</p></article>
+    <article><span>03</span><h3>Test on new batches</h3><p>Hold out complete cultivation batches. Compare with a projected-area baseline and report error and bias before using the model to estimate biomass.</p></article>
+  </div>
+  <p class="kelp-context"><strong>Model context:</strong> This case study explores an application of the video and spatial reasoning described in <a href="https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence">OpenAI’s GPT-6.3 Astra announcement</a>. The portfolio plays pre-rendered media; it does not run a live Astra model.</p>
+</section>
+</main>
+<footer class="kelp-footer"><div class="kelp-wrap"><a href="../">← Back to Hubert Nguyen’s portfolio</a><a href="../#seaweed-imaging">Related: seaweed growth imaging ↗</a></div></footer>
+</body>
+</html>
