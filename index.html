@@ -49,6 +49,21 @@
 .lab-validation{display:flex;gap:12px;align-items:baseline;margin:18px 0 0;color:var(--tidal-muted);font-size:14px}
 .lab-validation strong{color:var(--ink);white-space:nowrap}
 @media(max-width:700px){.lab-machine-pair{grid-template-columns:1fr}.lab-machine+.lab-machine{border-left:0;border-top:1px solid var(--line)}.lab-pair-visual{padding-top:45px}.lab-validation{display:block}.lab-validation strong{display:block;margin-bottom:4px}}
+
+/* Actual instrument footage and photo */
+.lab-field-evidence{margin:28px 0 0}
+.lab-field-evidence>h3{font-size:clamp(24px,3vw,32px);margin:0 0 12px}
+.lab-field-evidence>p{color:var(--muted);margin:0 0 18px}
+.lab-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.lab-evidence-card{min-width:0;margin:0;background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.lab-evidence-media{aspect-ratio:4/3;background:#e6efeb;display:flex;align-items:center;justify-content:center;position:relative}
+.lab-evidence-media video,.lab-evidence-media img{display:block;width:100%;height:100%;object-fit:contain}
+.lab-evidence-media video{background:#122527}
+.lab-evidence-card figcaption{padding:18px 20px;color:var(--muted);font-size:14px}
+.lab-evidence-card figcaption strong{display:block;color:var(--ink);font-size:18px;margin-bottom:5px}
+.lab-evidence-card figcaption a{display:inline-block;margin:10px 12px 0 0;color:var(--accent);font-weight:600}
+.lab-evidence-label{font:700 11px/1.5 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 9px}
+@media(max-width:700px){.lab-evidence-grid{grid-template-columns:1fr}.lab-evidence-media{aspect-ratio:4/3}}
 </style>
 </head>
 <body class="portfolio-refresh">
@@ -155,6 +170,21 @@
       <div class="tags"><span>Computer vision</span><span>Optical calibration</span><span>24-well plate</span></div>
       <a class="text-link" href="seaweed/">Explore the separate kelp 3D research demo ↗</a>
     </article>
+  </div>
+
+  <div class="lab-field-evidence" aria-labelledby="lab-field-evidence-title">
+    <h3 id="lab-field-evidence-title">Beyond the render: real laboratory hardware.</h3>
+    <p>A view of the physical prototypes, with recorded motion where footage is available.</p>
+    <div class="lab-evidence-grid">
+      <figure class="lab-evidence-card">
+        <div class="lab-evidence-media"><video controls playsinline preload="metadata" poster="images/c3-sra-2026/ojip-december-poster.jpg" aria-label="Actual OJIP machine operating in the laboratory, December 2026"><source src="assets/media/projects/ojip/videos/ojip-december-2026.mp4" type="video/mp4">Your browser does not support embedded video.</video></div>
+        <figcaption><p class="lab-evidence-label">01 / Actual operating footage · Dec 2026</p><strong>OJIP measurement in action</strong>Original laboratory recording showing probe and well-plate movement, edited to focus on the hardware. Audio removed.<br><a href="assets/media/projects/ojip/videos/ojip-december-2026.mp4">Open recording ↗</a><a href="assets/media/projects/ojip/videos/ojip-probe-demo.mp4">Earlier probe demonstration ↗</a></figcaption>
+      </figure>
+      <figure class="lab-evidence-card">
+        <a class="lab-evidence-media" href="images/c3-sra-2026/seaweed-imaging-platform.webp" aria-label="Enlarge the real seaweed imaging platform photograph"><img src="images/c3-sra-2026/seaweed-imaging-platform.webp" loading="lazy" decoding="async" alt="Photograph of the physical seaweed imaging apparatus and plate"></a>
+        <figcaption><p class="lab-evidence-label">02 / Actual laboratory photograph</p><strong>Seaweed imaging machine</strong>The physical imaging platform used for plate-based experiments. View the sample-analysis images separately; this is a photograph rather than operating footage.<br><a href="#seaweed-imaging">View actual device and sample-analysis images ↗</a></figcaption>
+      </figure>
+    </div>
   </div>
   <p class="lab-validation"><strong>Research prototypes</strong><span>Both models are visual reconstructions of the instrument designs. Positioning, optical repeatability and area accuracy require reference measurements; projected area is not a validated biomass or volume estimate.</span></p>
 </section>
